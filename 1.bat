@@ -1,0 +1,1 @@
+cd C:\Users\Administrator\Desktop\ye && streamlit run m1_.py
